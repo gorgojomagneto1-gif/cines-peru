@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "scrape_date": "2025-12-13T01:38:55.343042",
+    "source": "Cinepolis Peru",
+    "url": "https://cinepolis.com.pe"
+  },
+  "summary": {
+    "total_movies": 13,
+    "en_cartelera": 12,
+    "preventas": 1,
+    "proximamente": 0,
+    "total_cities": 3,
+    "total_cinemas": 5,
+    "genres": {
+      "COMEDIA": 1,
+      "DRAMA": 3,
+      "FANTASÍA": 2,
+      "Sin clasificar": 3,
+      "INFANTIL": 2,
+      "ANIMACIÓN": 1,
+      "ACCIÓN": 1
+    }
+  },
+  "cities": [
+    {
+      "name": "Arequipa, Perú",
+      "slug": "arequipa-peru",
+      "lat": "-12.0553453",
+      "lng": "-77.0451853",
+      "cinemas": [
+        {
+          "name": "Cinépolis Arequipa Center",
+          "slug": "cinepolis-arequipa-center"
+        }
+      ]
+    },
+    {
+      "name": "Lima, Perú",
+      "slug": "lima-peru",
+      "lat": "-12.0553453",
+      "lng": "-77.0451853",
+      "cinemas": [
+        {
+          "name": "Cinépolis Larcomar",
+          "slug": "cinepolis-larcomar"
+        },
+        {
+          "name": "Cinépolis Plaza Norte",
+          "slug": "cinepolis-plaza-norte"
+        },
+        {
+          "name": "Cinépolis Santa Anita",
+          "slug": "cinepolis-santa-anita"
+        }
+      ]
+    },
+    {
+      "name": "Pucallpa, Perú",
+      "slug": "pucallpa-peru",
+      "lat": "-6.141111",
+      "lng": "-78.383611",
+      "cinemas": [
+        {
+          "name": "Cinépolis Pucallpa",
+          "slug": "cinepolis-pucallpa"
+        }
+      ]
+    }
+  ],
+  "cinemas": [
+    {
+      "name": "Cinépolis Arequipa Center",
+      "slug": "cinepolis-arequipa-center",
+      "city": "Arequipa, Perú"
+    },
+    {
+      "name": "Cinépolis Larcomar",
+      "slug": "cinepolis-larcomar",
+      "city": "Lima, Perú"
+    },
+    {
+      "name": "Cinépolis Plaza Norte",
+      "slug": "cinepolis-plaza-norte",
+      "city": "Lima, Perú"
+    },
+    {
+      "name": "Cinépolis Santa Anita",
+      "slug": "cinepolis-santa-anita",
+      "city": "Lima, Perú"
+    },
+    {
+      "name": "Cinépolis Pucallpa",
+      "slug": "cinepolis-pucallpa",
+      "city": "Pucallpa, Perú"
+    }
+  ],
+  "movies": [
+    {
+      "title": "Bugonia",
+      "slug": "bugonia",
+      "original_title": "Bugonia",
+      "genre": "COMEDIA",
+      "rating": "B14",
+      "director": "Yorgos  Lanthimos",
+      "actors": [
+        "Jesse Plemons",
+        "Aidan Delbis",
+        "Emma Stone"
+      ],
+      "distributor": "Universal (Peru)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51380/1/1/51380.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/bugonia/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-larcomar"
+      ],
+      "duration_minutes": 120,
+      "movie_id": "51380",
+      "cinemas_count": 1
+    },
+    {
+      "title": "Chavín de Huántar: el rescate del siglo",
+      "slug": "chavin-de-huantar-el-rescate-del-siglo",
+      "original_title": null,
+      "genre": "DRAMA",
+      "rating": "B14",
+      "director": "Diego de  León",
+      "actors": [
+        "André Silva",
+        "Miguel  Iza",
+        "Rodrigo Sánchez Patiño"
+      ],
+      "distributor": "BF",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51331/1/1/51331.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/chavin-de-huantar-el-rescate-del-siglo/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-plaza-norte",
+        "cinepolis-larcomar",
+        "cinepolis-santa-anita"
+      ],
+      "duration_minutes": 95,
+      "movie_id": "51331",
+      "cinemas_count": 3
+    },
+    {
+      "title": "El descubridor de leyendas",
+      "slug": "el-descubridor-de-leyendas",
+      "original_title": null,
+      "genre": "FANTASÍA",
+      "rating": "B14",
+      "director": "Stanley Tong",
+      "actors": [
+        "Jackie Chan",
+        "Coulee Nazha"
+      ],
+      "distributor": "SONY (Peru)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51860/1/1/51860.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/el-descubridor-de-leyendas/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-plaza-norte",
+        "cinepolis-larcomar",
+        "cinepolis-santa-anita"
+      ],
+      "duration_minutes": 129,
+      "movie_id": "51860",
+      "cinemas_count": 3
+    },
+    {
+      "title": "Five Nights at Freddy´s 2",
+      "slug": "five-nights-at-freddys-2",
+      "original_title": "Five Nights at Freddy´s",
+      "genre": null,
+      "rating": "B14",
+      "director": "Emma Tammi",
+      "actors": [
+        "Elizabeth Lail",
+        "Piper Rubio",
+        "Josh Hutcherson"
+      ],
+      "distributor": "Universal (Peru)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51578/1/1/51578.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/five-nights-at-freddys-2/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-plaza-norte",
+        "cinepolis-larcomar",
+        "cinepolis-santa-anita"
+      ],
+      "duration_minutes": 104,
+      "movie_id": "51578",
+      "cinemas_count": 3
+    },
+    {
+      "title": "Fuimos héroes",
+      "slug": "fuimos-heroes",
+      "original_title": "Fuimos héroes",
+      "genre": "DRAMA",
+      "rating": "B14",
+      "director": null,
+      "actors": [],
+      "distributor": "STAR FILMS (Peru)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51785/1/1/51785.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/fuimos-heroes/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-plaza-norte",
+        "cinepolis-larcomar"
+      ],
+      "duration_minutes": 55,
+      "movie_id": "51785",
+      "cinemas_count": 2
+    },
+    {
+      "title": "Noche de paz, Noches de horror",
+      "slug": "noche-de-paz-noches-de-horror",
+      "original_title": null,
+      "genre": null,
+      "rating": "B14",
+      "director": "Mike P.  Nelson",
+      "actors": [
+        "Rohan Campbell",
+        "Ruby Modine",
+        "mark Acheson"
+      ],
+      "distributor": "DIAMOND FILMS (INDEPENDIENTE)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51816/1/1/51816.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/noche-de-paz-noches-de-horror/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-plaza-norte",
+        "cinepolis-larcomar",
+        "cinepolis-santa-anita"
+      ],
+      "duration_minutes": 94,
+      "movie_id": "51816",
+      "cinemas_count": 3
+    },
+    {
+      "title": "RE: El Grinch (25 Aniversario)",
+      "slug": "re-el-grinch-25-aniversario",
+      "original_title": null,
+      "genre": "INFANTIL",
+      "rating": "A",
+      "director": "Ron Howard",
+      "actors": [
+        "Rachel Bailit",
+        "Jeffrey Tambor",
+        "Jim Carrey"
+      ],
+      "distributor": "Universal (Peru)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51815/1/1/51815.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/re-el-grinch-25-aniversario/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-plaza-norte",
+        "cinepolis-larcomar",
+        "cinepolis-santa-anita"
+      ],
+      "duration_minutes": 105,
+      "movie_id": "51815",
+      "cinemas_count": 3
+    },
+    {
+      "title": "RE: El resplandor",
+      "slug": "re-el-resplandor",
+      "original_title": "RE: El resplandor",
+      "genre": null,
+      "rating": "B14",
+      "director": "Stanley Kubrick",
+      "actors": [
+        "Jack Nicholson",
+        "Shelley Duvall",
+        "Danny Lloyd"
+      ],
+      "distributor": "WARNER (Peru)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51079/1/1/51079.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/re-el-resplandor/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-larcomar"
+      ],
+      "duration_minutes": 146,
+      "movie_id": "51079",
+      "cinemas_count": 1
+    },
+    {
+      "title": "Wicked: Por Siempre",
+      "slug": "wicked-por-siempre",
+      "original_title": null,
+      "genre": "ANIMACIÓN",
+      "rating": "A",
+      "director": "Jon M.  Chu",
+      "actors": [
+        "Cynthia  Erivo",
+        "Ariana  Grande",
+        "Jonathan  Bailey"
+      ],
+      "distributor": "Universal (Peru)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51576/1/1/51576.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/wicked-por-siempre/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-larcomar"
+      ],
+      "duration_minutes": 138,
+      "movie_id": "51576",
+      "cinemas_count": 1
+    },
+    {
+      "title": "Zootopia 2",
+      "slug": "zootopia-2",
+      "original_title": null,
+      "genre": "INFANTIL",
+      "rating": "A",
+      "director": "Jared Bush",
+      "actors": [
+        "Ginnifer Goodwin",
+        "Ke Huy Quan",
+        "Jason Bateman"
+      ],
+      "distributor": "DISNEY (Peru)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51577/1/1/51577.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/zootopia-2/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-plaza-norte",
+        "cinepolis-larcomar",
+        "cinepolis-santa-anita"
+      ],
+      "duration_minutes": 108,
+      "movie_id": "51577",
+      "cinemas_count": 3
+    },
+    {
+      "title": "Depredador: Tierras Salvajes",
+      "slug": "depredador-tierras-salvajes",
+      "original_title": "Depredador: Tierras Salvajes",
+      "genre": "ACCIÓN",
+      "rating": "B14",
+      "director": "Dan Trachtenberg",
+      "actors": [
+        "Elle Fanning",
+        "Dimitrius Koloamatangi"
+      ],
+      "distributor": "DISNEY (Peru)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51324/1/1/51324.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/depredador-tierras-salvajes/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-plaza-norte",
+        "cinepolis-santa-anita"
+      ],
+      "duration_minutes": 107,
+      "movie_id": "51324",
+      "cinemas_count": 2
+    },
+    {
+      "title": "Nada es lo que parece 3",
+      "slug": "nada-es-lo-que-parece-3",
+      "original_title": null,
+      "genre": "DRAMA",
+      "rating": "B14",
+      "director": "Ruben Fleischer",
+      "actors": [
+        "Dave Franco",
+        "Woody Harrelson",
+        "Jesse Eisenberg"
+      ],
+      "distributor": "BF",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51439/1/1/51439.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/nada-es-lo-que-parece-3/",
+      "category": "cartelera",
+      "cinemas": [
+        "cinepolis-plaza-norte"
+      ],
+      "duration_minutes": 112,
+      "movie_id": "51439",
+      "cinemas_count": 1
+    },
+    {
+      "title": "Avatar: Fuego y Cenizas",
+      "slug": "avatar-fuego-y-cenizas",
+      "original_title": null,
+      "genre": "FANTASÍA",
+      "rating": "A",
+      "director": "James Cameron",
+      "actors": [
+        "Zoe  Saldaña",
+        "Sam Worthington",
+        "Stephen Lang"
+      ],
+      "distributor": "DISNEY (Peru)",
+      "poster_url": "https://static.cinepolis.com/img/peliculas/51664/1/1/51664.jpg",
+      "url": "https://cinepolis.com.pe/pelicula/avatar-fuego-y-cenizas/",
+      "category": "preventa",
+      "cinemas": [
+        "cinepolis-plaza-norte",
+        "cinepolis-larcomar",
+        "cinepolis-santa-anita"
+      ],
+      "cinemas_count": 3,
+      "is_presale": true
+    }
+  ]
+}

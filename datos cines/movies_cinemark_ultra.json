@@ -1,0 +1,724 @@
+{
+  "cinema": "Cinemark Perú",
+  "url": "https://www.cinemark-peru.com/elegir-pelicula",
+  "total_movies": 19,
+  "showing_now": 14,
+  "presale": 5,
+  "movies": [
+    {
+      "id": "ce3faeef-1de2-4602-8a2b-ce3d982a9671",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "100 METROS",
+      "genres": "$undefined",
+      "duration": "1h 46m",
+      "whiteLabel": "Estreno",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008619.jpg",
+      "link": "/pelicula/100-metros",
+      "tags": [
+        {
+          "label": "Estreno",
+          "id": 0
+        }
+      ],
+      "premiere": true,
+      "corporateId": "107627",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        },
+        {
+          "name": "Subtitulada",
+          "shortName": "SUB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "11/12/2025",
+      "releaseDate": "-3 Días",
+      "slug": "100-metros",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "4da8d6b9-031c-45de-a9d2-d5ee98fd621c",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "FUIMOS HEROES",
+      "genres": "$undefined",
+      "duration": "55m",
+      "whiteLabel": "Estreno",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008580.jpg",
+      "link": "/pelicula/fuimos-heroes",
+      "tags": [
+        {
+          "label": "Estreno",
+          "id": 0
+        }
+      ],
+      "premiere": true,
+      "corporateId": "107379",
+      "languages": [
+        {
+          "name": "ESPAÑOL",
+          "shortName": "ESP"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "11/12/2025",
+      "releaseDate": "-3 Días",
+      "slug": "fuimos-heroes",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "f497234e-9ab5-43c7-ba65-349b1badba84",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "NOCHE DE PAZ NOCHE DE HORROR",
+      "genres": "$undefined",
+      "duration": "1h 36m",
+      "whiteLabel": "Estreno",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008577.jpg",
+      "link": "/pelicula/noche-de-paz-noche-de-horror",
+      "tags": [
+        {
+          "label": "Estreno",
+          "id": 0
+        }
+      ],
+      "premiere": true,
+      "corporateId": "107375",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "11/12/2025",
+      "releaseDate": "-3 Días",
+      "slug": "noche-de-paz-noche-de-horror",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "bad0a85b-9a9e-4af2-bc4b-5aeed24d110d",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "BUGONIA",
+      "genres": "$undefined",
+      "duration": "2h",
+      "whiteLabel": "Estreno",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008600.jpg",
+      "link": "/pelicula/bugonia",
+      "tags": [
+        {
+          "label": "Estreno",
+          "id": 0
+        }
+      ],
+      "premiere": true,
+      "corporateId": "107374",
+      "languages": [
+        {
+          "name": "Subtitulada",
+          "shortName": "SUB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "11/12/2025",
+      "releaseDate": "-3 Días",
+      "slug": "bugonia",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "044c7f97-c845-4f20-811e-ede49e716d5c",
+      "rating": "ratingAtc",
+      "originalRating": "APT",
+      "title": "EL GRINCH [2000]",
+      "genres": "$undefined",
+      "duration": "1h 44m",
+      "whiteLabel": "Estreno",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008617.jpg",
+      "link": "/pelicula/el-grinch-2000",
+      "tags": [
+        {
+          "label": "Estreno",
+          "id": 0
+        }
+      ],
+      "premiere": true,
+      "corporateId": "107373",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "11/12/2025",
+      "releaseDate": "-3 Días",
+      "slug": "el-grinch-2000",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "744bf59f-8537-41c9-af7d-37d4c6ba594f",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "EL DESCUBRIDOR DE LEYENDAS",
+      "genres": "$undefined",
+      "duration": "2h 9m",
+      "whiteLabel": "Estreno",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008665.jpg",
+      "link": "/pelicula/el-descubridor-de-leyendas",
+      "tags": [
+        {
+          "label": "Estreno",
+          "id": 0
+        }
+      ],
+      "premiere": true,
+      "corporateId": "107372",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "11/12/2025",
+      "releaseDate": "-3 Días",
+      "slug": "el-descubridor-de-leyendas",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "aff8c7f6-019a-4570-8e9a-5b0a8df69fe2",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "THE CURE THE SHOW OF A LOST WORLD",
+      "genres": "$undefined",
+      "duration": "2h 47m",
+      "whiteLabel": "Estreno",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008593.jpg",
+      "link": "/pelicula/the-cure-the-show-of-a-lost-world",
+      "tags": [
+        {
+          "label": "Estreno",
+          "id": 0
+        }
+      ],
+      "premiere": true,
+      "corporateId": "107315",
+      "languages": [
+        {
+          "name": "Subtitulada",
+          "shortName": "SUB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "11/12/2025",
+      "releaseDate": "-3 Días",
+      "slug": "the-cure-the-show-of-a-lost-world",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "f472226a-9a4c-46df-8714-9c662f699358",
+      "rating": "ratingAtc",
+      "originalRating": "APT",
+      "title": "AVATAR FUEGO Y CENIZAS",
+      "genres": "$undefined",
+      "duration": "3h 14m",
+      "whiteLabel": "$undefined",
+      "status": "PRESALE",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008566.jpg",
+      "link": "/pelicula/avatar-fuego-y-cenizas",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "107317",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        },
+        {
+          "name": "Subtitulada",
+          "shortName": "SUB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "REAL 3D",
+          "shortName": "3D"
+        },
+        {
+          "name": "D-BOX",
+          "shortName": "DBOX"
+        },
+        {
+          "name": "SALA XD",
+          "shortName": "XD"
+        },
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "18/12/2025",
+      "releaseDate": "4 Días",
+      "slug": "avatar-fuego-y-cenizas",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "c0e7137b-03cd-4e90-b843-307431365338",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "LA EMPLEADA [PRE]",
+      "genres": "$undefined",
+      "duration": "2h 11m",
+      "whiteLabel": "$undefined",
+      "status": "PRESALE",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008677.jpg",
+      "link": "/pelicula/la-empleada-pre",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "107709",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        },
+        {
+          "name": "Subtitulada",
+          "shortName": "SUB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "19/12/2025",
+      "releaseDate": "5 Días",
+      "slug": "la-empleada-pre",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "27579c9a-2431-4580-825b-c02be300fb5b",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "FIVE NIGHTS AT FREDDYS 2",
+      "genres": "$undefined",
+      "duration": "1h 44m",
+      "whiteLabel": "$undefined",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008185.jpg",
+      "link": "/pelicula/five-nights-at-freddys-2",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "107273",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        },
+        {
+          "name": "SALA XD",
+          "shortName": "XD"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "04/12/2025",
+      "releaseDate": "-10 Días",
+      "slug": "five-nights-at-freddys-2",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "54ce3693-bbe6-4781-bc8e-702ebb816e35",
+      "rating": "ratingAtc",
+      "originalRating": "APT",
+      "title": "BOB ESPONJA: EN BUSCA DE LOS PANT",
+      "genres": "$undefined",
+      "duration": "1h 36m",
+      "whiteLabel": "$undefined",
+      "status": "PRESALE",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008606.jpg",
+      "link": "/pelicula/bob-esponja-en-busca-de-los-pant",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "107380",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        },
+        {
+          "name": "D-BOX",
+          "shortName": "DBOX"
+        },
+        {
+          "name": "REAL 3D",
+          "shortName": "3D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "25/12/2025",
+      "releaseDate": "11 Días",
+      "slug": "bob-esponja-en-busca-de-los-pant",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "023e93a7-eb25-41b9-aabe-9334ab8ee51b",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "#RUNSEOKJIN_EP.TOUR - THE MOVIE",
+      "genres": "$undefined",
+      "duration": "1h 35m",
+      "whiteLabel": "$undefined",
+      "status": "PRESALE",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008650.jpg",
+      "link": "/pelicula/runseokjin-ep-tour-the-movie",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "107628",
+      "languages": [
+        {
+          "name": "Subtitulada",
+          "shortName": "SUB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "27/12/2025",
+      "releaseDate": "13 Días",
+      "slug": "runseokjin-ep-tour-the-movie",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "f0e11ef6-eddd-44c4-8ed0-caef0bbe6b6e",
+      "rating": "ratingAtc",
+      "originalRating": "APT",
+      "title": "ZOOTOPIA 2",
+      "genres": "$undefined",
+      "duration": "1h 47m",
+      "whiteLabel": "$undefined",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008505.jpg",
+      "link": "/pelicula/zootopia-2",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "107093",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "REAL 3D",
+          "shortName": "3D"
+        },
+        {
+          "name": "D-BOX",
+          "shortName": "DBOX"
+        },
+        {
+          "name": "SALA XD",
+          "shortName": "XD"
+        },
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "27/11/2025",
+      "releaseDate": "-17 Días",
+      "slug": "zootopia-2",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "88cfb645-a682-4e90-a070-4bfb10f424b4",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "JUJUTSU KAISEN EJECUCION",
+      "genres": "$undefined",
+      "duration": "1h 30m",
+      "whiteLabel": "$undefined",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008443.jpg",
+      "link": "/pelicula/jujutsu-kaisen-ejecucion",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "107267",
+      "languages": [
+        {
+          "name": "Subtitulada",
+          "shortName": "SUB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "20/11/2025",
+      "releaseDate": "-24 Días",
+      "slug": "jujutsu-kaisen-ejecucion",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "28f4e9a1-b373-40af-b3c2-0f1596c3109b",
+      "rating": "ratingAtc",
+      "originalRating": "APT",
+      "title": "WICKED POR SIEMPRE",
+      "genres": "$undefined",
+      "duration": "2h 18m",
+      "whiteLabel": "$undefined",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008187.jpg",
+      "link": "/pelicula/wicked-por-siempre",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "101766",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        },
+        {
+          "name": "Subtitulada",
+          "shortName": "SUB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        },
+        {
+          "name": "D-BOX",
+          "shortName": "DBOX"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "20/11/2025",
+      "releaseDate": "-24 Días",
+      "slug": "wicked-por-siempre",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "8ee87587-dfda-46b8-b82f-d3432e382bdd",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "NADA ES LO QUE PARECE 3",
+      "genres": "$undefined",
+      "duration": "1h 52m",
+      "whiteLabel": "$undefined",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008011.jpg",
+      "link": "/pelicula/nada-es-lo-que-parece-3",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "107178",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        },
+        {
+          "name": "SALA XD",
+          "shortName": "XD"
+        },
+        {
+          "name": "D-BOX",
+          "shortName": "DBOX"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "13/11/2025",
+      "releaseDate": "-31 Días",
+      "slug": "nada-es-lo-que-parece-3",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "f659393d-6914-4e0f-aaf0-a0184a7639e5",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "DEPREDADOR TIERRAS SALVAJES",
+      "genres": "$undefined",
+      "duration": "1h 46m",
+      "whiteLabel": "$undefined",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008153.jpg",
+      "link": "/pelicula/depredador-tierras-salvajes",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "106781",
+      "languages": [
+        {
+          "name": "Doblada",
+          "shortName": "DOB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        },
+        {
+          "name": "D-BOX",
+          "shortName": "DBOX"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "06/11/2025",
+      "releaseDate": "-38 Días",
+      "slug": "depredador-tierras-salvajes",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "8b1325e3-1d78-457e-ba72-8a0543baf0cf",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "MEGADETH: BEHIND THE MASK",
+      "genres": "$undefined",
+      "duration": "1h 48m",
+      "whiteLabel": "$undefined",
+      "status": "PRESALE",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008675.jpg",
+      "link": "/pelicula/megadeth-behind-the-mask",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "107710",
+      "languages": [
+        {
+          "name": "Subtitulada",
+          "shortName": "SUB"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "22/01/2026",
+      "releaseDate": "1 Mes",
+      "slug": "megadeth-behind-the-mask",
+      "hasRelaxedFunctions": false
+    },
+    {
+      "id": "cc49e0c4-6efa-4c55-8e6a-c19ddc0d0393",
+      "rating": "rating14",
+      "originalRating": "M14",
+      "title": "CHAVIN DE HUANTAR EL RESCATE DEL SIGLO",
+      "genres": "$undefined",
+      "duration": "1h 35m",
+      "whiteLabel": "$undefined",
+      "status": "SHOWING_NOW",
+      "src": "https://sacnkprodpecms.blob.core.windows.net/content/posters/HO00008184.jpg",
+      "link": "/pelicula/chavin-de-huantar-el-rescate-del-siglo",
+      "tags": [],
+      "premiere": false,
+      "corporateId": "106482",
+      "languages": [
+        {
+          "name": "ESPAÑOL",
+          "shortName": "ESP"
+        }
+      ],
+      "formats": [
+        {
+          "name": "2D",
+          "shortName": "2D"
+        },
+        {
+          "name": "SALA XD",
+          "shortName": "XD"
+        }
+      ],
+      "recommended": false,
+      "openingDate": "30/10/2025",
+      "releaseDate": "-45 Días",
+      "slug": "chavin-de-huantar-el-rescate-del-siglo",
+      "hasRelaxedFunctions": false
+    }
+  ]
+}
